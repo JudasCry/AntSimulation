@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+db.sqlite3
+venv/
+.env
+
+# React
+ant-frontend/node_modules/
+ant-frontend/build/
+
+# IDE
+.vscode/
+.idea/
